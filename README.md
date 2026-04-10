@@ -3,6 +3,8 @@
 ## 项目简介
 
 本仓库包含线性代数相关的学习资料，主要是一份详细的线性代数 PDF 文档。
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/5ad19523-8d8c-4efa-9680-b8bb53d3bf9d" />
+
 
 ## 文件说明
 
